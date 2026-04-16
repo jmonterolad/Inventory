@@ -3356,11 +3356,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\jdmd_\\OneDrive\\Documentos\\Coding Playground\\inventos\\.NET\\Inventario\\Inventario.csproj",
+      "projectUniqueName": "C:\\Users\\jdmd_\\Documents\\Coding Playground\\projects\\.net\\Inventory\\Inventario.csproj",
       "projectName": "Inventario",
-      "projectPath": "C:\\Users\\jdmd_\\OneDrive\\Documentos\\Coding Playground\\inventos\\.NET\\Inventario\\Inventario.csproj",
+      "projectPath": "C:\\Users\\jdmd_\\Documents\\Coding Playground\\projects\\.net\\Inventory\\Inventario.csproj",
       "packagesPath": "C:\\Users\\jdmd_\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\jdmd_\\OneDrive\\Documentos\\Coding Playground\\inventos\\.NET\\Inventario\\obj\\",
+      "outputPath": "C:\\Users\\jdmd_\\Documents\\Coding Playground\\projects\\.net\\Inventory\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\jdmd_\\AppData\\Roaming\\NuGet\\NuGet.Config"
